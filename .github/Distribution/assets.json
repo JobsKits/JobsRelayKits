@@ -1,0 +1,13 @@
+[
+  "JobsRelayKits-Ubuntu-x86_64.tar.gz",
+  "JobsRelayKits-MacOS-arm64.zip",
+  "JobsRelayKits-Windows-x86_64.zip",
+  "JobsRelayKits-MacOS-x86_64.zip",
+  "JobsRelayKits-Ubuntu-arm64.tar.gz",
+  "JobsRelayKits-Debian-x86_64.tar.gz",
+  "JobsRelayKits-Debian-arm64.tar.gz",
+  "JobsRelayKits-RockyLinux-x86_64.tar.gz",
+  "JobsRelayKits-RockyLinux-arm64.tar.gz",
+  "JobsRelayKits-AlibabaCloudLinux-x86_64.tar.gz",
+  "JobsRelayKits-AlibabaCloudLinux-arm64.tar.gz"
+]

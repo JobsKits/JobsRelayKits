@@ -1,0 +1,58 @@
+# JobsRelayKits 根目录及各组件忽略构建结果，并隔离部署环境中的身份和状态。
+# Build products and local-only state
+.DS_Store
+target/
+node_modules/
+dist/
+# 证书和私钥由使用者单独配置。
+*.pem
+*.key
+# 本地数据库、事务日志和环境变量只在实例所在机器保存。
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.log
+.env
+.env.*
+# 节点、资源池与控制器配置可能包含本机地址和凭据。
+/Local/
+**/config.json
+**/node.json
+**/pool.json
+**/controller.json
+# 入网票据、租户和观察者资料不随源码分发。
+*.ticket
+*.tenant
+*.observer
+
+# 本地项目技能与编译、调试、离线部署产物
+/.agents/skills/
+/发布包/
+/代码/项目依赖/*/发布包/
+/代码/项目依赖/*/.agents/skills/
+# 各端构建输出、依赖和工具缓存。
+.build/
+build/
+Build/
+Dist/
+DerivedData/
+Pods/
+.dart_tool/
+.gradle/
+.swiftpm/
+.hvigor/
+oh_modules/
+# 开发机的 IDE 状态、SDK 路径和插件登记表。
+xcuserdata/
+*.xcuserstate
+local.properties
+.flutter-plugins-dependencies
+# Node.js 依赖与 Python 字节码缓存以及本机索引。
+node_modules
+__pycache__/
+*.pyc
+.codegraph/
+
+# 各级项目报告仅保留在本机，含接入示例和内嵌依赖。
+项目相关报告/
