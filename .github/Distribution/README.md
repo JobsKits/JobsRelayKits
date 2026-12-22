@@ -46,6 +46,6 @@
 
 按[两个程序的构建、校验和离线启动说明](../../部署/README.md#local-build)准备根目录 `发布包/`。新克隆不会包含这个本机目录。
 
-[本地压测证据](../../项目相关报告/负载与权限回归/README.md)与 [GitHub 托管运行](https://github.com/JobsKits/JobsRelayKits/actions)单列。发布流程的本地演练不会上传文件或代替平台验收。
+[本地压测证据](../../.项目相关报告/负载与权限回归/README.md)与 [GitHub 托管运行](https://github.com/JobsKits/JobsRelayKits/actions)单列。发布流程的本地演练不会上传文件或代替平台验收。
 
 <a id="🔚" href="#前言" style="font-size:17px; color:green; font-weight:bold;">我是有底线的➤点我回到首页</a>

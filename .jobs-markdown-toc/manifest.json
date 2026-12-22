@@ -53,12 +53,12 @@
     "部署/模块路径与成功记录/README.md",
     "需求/README.md",
     "需求/项目需求与开发评审/README.md",
-    "项目相关报告/多节点回归/README.md",
-    "项目相关报告/生产准备/README.md",
-    "项目相关报告/界面资产盘点/README.md",
-    "项目相关报告/负载与权限回归/README.md",
-    "项目相关报告/需求复核/README.md",
-    "项目相关报告/首轮实测/README.md",
+    ".项目相关报告/多节点回归/README.md",
+    ".项目相关报告/生产准备/README.md",
+    ".项目相关报告/界面资产盘点/README.md",
+    ".项目相关报告/负载与权限回归/README.md",
+    ".项目相关报告/需求复核/README.md",
+    ".项目相关报告/首轮实测/README.md",
     ".jobs-markdown-toc/README.md"
   ],
   "countOnly": []
